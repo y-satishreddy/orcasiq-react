@@ -1,0 +1,178 @@
+<<<<<<< HEAD
+/* Shared Carousel Section Styling */
+.carousel-section {
+  position: relative;
+  overflow: hidden;
+  width: 100%;
+  display: flex;
+  animation: slideIn 0.5s ease-out;
+}
+
+/* Slide Animation */
+@keyframes slideIn {
+  0% {
+    transform: translateX(100%);
+  }
+  100% {
+    transform: translateX(0);
+  }
+}
+
+/* Item Wrapper Setup */
+=======
+.carousel-section {
+  position: relative;
+  overflow: hidden;
+  height: 70vh;
+  width: 100%;
+  padding-top: 1%;
+  padding-bottom: 1%;
+  padding-left: 0px;
+  padding-right: 0px;
+  box-sizing: border-box;
+}
+
+>>>>>>> 55415b2c875d1e4de78bde9d61b9f00fc8255c9f
+.carousel-item-wrapper {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  opacity: 0;
+  z-index: 0;
+<<<<<<< HEAD
+  transition: opacity 1s ease-in-out, z-index 1s;
+  box-sizing: border-box;
+}
+
+/* Show Active Slide */
+=======
+  padding-left: 0px;
+  padding-right: 0px;
+  transition: opacity 1s ease-in-out, z-index 1s;
+  padding-top: 1%;
+  padding-bottom: 1%;
+  box-sizing: border-box;
+}
+
+/* Show the active one */
+>>>>>>> 55415b2c875d1e4de78bde9d61b9f00fc8255c9f
+.carousel-item-wrapper.show {
+  opacity: 1;
+  z-index: 1;
+}
+
+<<<<<<< HEAD
+/* --- Mobile Styling --- */
+@media (max-width: 767px) {
+  .carousel-section {
+    flex-direction: column;
+    height: auto !important;
+    padding: 16px 12px;
+  }
+
+  .carousel-item-wrapper {
+    position: relative;
+    opacity: 1 !important;
+    z-index: 1;
+  }
+
+  .carousel-item {
+    flex-direction: column;
+    padding: 0;
+    height: auto !important;
+  }
+
+  .carousel-item img {
+    width: 100%;
+    height: auto !important;
+    border-radius: 12px;
+    margin-bottom: 16px;
+  }
+
+  .carousel-item button {
+    width: 100%;
+    text-align: center;
+  }
+
+  /* Override minimum height of wrapper for tiny screens */
+  .banner-container {
+    min-height: 400px !important;
+    height: auto !important;
+  }
+}
+
+/* --- Tablet/Desktop Styling --- */
+@media (min-width: 768px) {
+  .carousel-section {
+    height: 100vh;
+    padding: 20px;
+  }
+
+  .carousel-item {
+    height: 100%;
+  }
+
+  .carousel-item img {
+    height: 100%;
+    object-fit: cover;
+  }
+
+  .banner-container {
+    height: 70vh;
+  }
+}
+/* Slide from right animation */
+@keyframes slideInRight {
+  from {
+    transform: translateX(100%);
+  }
+  to {
+    transform: translateX(0%);
+  }
+}
+
+.slide-in-right {
+  animation: slideInRight 0.6s ease-out;
+=======
+/* Style the components */
+.carousel-item {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100%;
+  font-size: 3rem;
+  color: white;
+}
+
+.blue {
+  background-color: steelblue;
+}
+
+.green {
+  background-color: seagreen;
+}
+
+@media (max-width: 600px) {
+  .carousel-section {
+    height: 80vh;
+    padding: 20px;
+  }
+}
+.carousel-section {
+  display: flex;
+  overflow: hidden;
+  position: relative;
+  animation: slideIn 0.5s ease-out;
+}
+
+@keyframes slideIn {
+  0% {
+    transform: translateX(100%); /* Start from right outside */
+  }
+  100% {
+    transform: translateX(0); /* End in normal position */
+  }
+>>>>>>> 55415b2c875d1e4de78bde9d61b9f00fc8255c9f
+}
